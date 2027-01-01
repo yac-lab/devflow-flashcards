@@ -25,7 +25,7 @@ class AboutScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('A propos')),
+    appBar: AppBar(title: const Text('À propos')),
     backgroundColor: const Color(0xFFF6F7F9),
     body: Center(
       child: SingleChildScrollView(
@@ -69,7 +69,7 @@ class AboutScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 6),
                 Text(
-                  'Application de revision interactive pour apprendre Flutter, Dart et les bases du developpement mobile.',
+                  'Application de révision interactive pour apprendre Flutter, Dart et les bases du développement mobile.',
                   textAlign: TextAlign.center,
                   style: GoogleFonts.nunito(
                     fontSize: 13,
@@ -81,7 +81,7 @@ class AboutScreen extends StatelessWidget {
                 Divider(color: Colors.grey.shade200, height: 1),
                 const SizedBox(height: 10),
                 Text(
-                  'Equipe projet',
+                  'Équipe projet',
                   style: GoogleFonts.poppins(
                     fontSize: 14,
                     fontWeight: FontWeight.w700,

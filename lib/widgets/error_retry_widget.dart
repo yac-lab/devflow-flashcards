@@ -16,7 +16,7 @@ class ErrorRetryWidget extends StatelessWidget {
         Icon(Icons.wifi_off, size: 64, color: Colors.red.shade200),
         const SizedBox(height: 16),
         Text(message, textAlign: TextAlign.center),
-        ElevatedButton(onPressed: onRetry, child: const Text('Reessayer')),
+        ElevatedButton(onPressed: onRetry, child: const Text('Réessayer')),
       ],
     ),
   );

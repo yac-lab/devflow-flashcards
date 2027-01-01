@@ -9,7 +9,7 @@ class DetailScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('Reponse')),
+    appBar: AppBar(title: const Text('Réponse')),
     body: SingleChildScrollView(
       padding: const EdgeInsets.all(24),
       child: Column(
@@ -31,7 +31,7 @@ class DetailScreen extends StatelessWidget {
             ),
           ),
           const Divider(height: 40),
-          _section('LA REPONSE', card.answer, Colors.blue.shade50),
+          _section('LA RÉPONSE', card.answer, Colors.blue.shade50),
           const SizedBox(height: 20),
           _section('EXPLICATION', card.explanation, Colors.grey.shade100),
           const SizedBox(height: 40),

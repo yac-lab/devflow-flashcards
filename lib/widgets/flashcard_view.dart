@@ -89,7 +89,7 @@ class FlashcardView extends StatelessWidget {
               Icon(Icons.touch_app, size: 16, color: Colors.grey.shade400),
               const SizedBox(width: 8),
               Text(
-                'Appuyez pour voir la reponse',
+                'Appuyez pour voir la réponse',
                 style: GoogleFonts.nunito(
                   fontSize: 13,
                   fontStyle: FontStyle.italic,

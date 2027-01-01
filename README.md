@@ -2,6 +2,10 @@
 
 **Application Flutter de flashcards pour réviser Flutter, Dart et Android.**
 
+[Essayer la démo · Try the demo](https://yac-lab.github.io/devflow-flashcards/)
+
+[![Test and deploy web demo](https://github.com/yac-lab/devflow-flashcards/actions/workflows/web-demo.yml/badge.svg)](https://github.com/yac-lab/devflow-flashcards/actions/workflows/web-demo.yml)
+
 [Français](#français) · [English](#english) · [Kreyòl](docs/abstract-ht.md)
 
 ## Aperçu · Preview

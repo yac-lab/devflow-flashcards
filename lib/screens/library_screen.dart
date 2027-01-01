@@ -11,7 +11,7 @@ class LibraryScreen extends StatelessWidget {
         context: c,
         builder: (context) => AlertDialog(
           title: const Text('Retirer des favoris'),
-          content: const Text('Voulez-vous effacer cet element ?'),
+          content: const Text('Voulez-vous effacer cet élément ?'),
           actions: [
             TextButton(
               onPressed: () => Navigator.of(context).pop(false),
