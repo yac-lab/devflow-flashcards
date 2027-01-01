@@ -67,10 +67,4 @@ Teknoloji ak pakè yo itilize:
 - url_launcher pou ouvri lyen ekstèn 
 - google_fonts pou amelyore aparans tipografi
 
-Dokiman sou itilizasyon AI:
-
-- [Yves Angello](../Apependix-Ai_Cesar_Yves_Angello.md)
-- [Wanguy](../AI-UsageWanguyC.md)
-- [Scarline](../AI-UsageScarlineJ.md)
-
 Aplikasyon an entegre yon sistèm cache lokal pou pèmèt itilizasyon menm si koneksyon entènèt la pa disponib.

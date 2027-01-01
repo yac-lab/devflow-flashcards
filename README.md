@@ -4,6 +4,12 @@
 
 [Français](#français) · [English](#english) · [Kreyòl](docs/abstract-ht.md)
 
+## Aperçu · Preview
+
+| Accueil · Home | Réponse · Answer | Favoris · Favorites |
+| --- | --- | --- |
+| <img src="docs/screenshots/accueil.png" width="240" alt="Accueil avec une carte et la progression"> | <img src="docs/screenshots/reponse.png" width="240" alt="Réponse, explication et lien vers la documentation"> | <img src="docs/screenshots/favoris.png" width="240" alt="Liste des cartes favorites"> |
+
 ## Français
 
 DevFlow aide les étudiants et les développeurs débutants à préparer un examen, une soutenance ou un entretien technique. Chaque carte pose une question, puis donne une réponse courte, une explication et un lien vers la documentation officielle.
@@ -55,8 +61,6 @@ lib/
 | Yves Angello Cesar | Modèle de données, API, stockage local, gestion d'état |
 | Wanguy Calvert | Écrans de lancement et d'accueil, navigation, progression |
 | Scarline Joseph | Écrans des favoris, de réponse et « À propos », logo, gestion des erreurs |
-
-L'utilisation de l'IA est documentée par chaque membre : [Yves Angello](Apependix-Ai_Cesar_Yves_Angello.md), [Wanguy](AI-UsageWanguyC.md), [Scarline](AI-UsageScarlineJ.md).
 
 ### Licence
 
