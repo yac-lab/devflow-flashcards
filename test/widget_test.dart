@@ -1,20 +1,24 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
-import 'package:flutter_test/flutter_test.dart';
-
 import 'package:devflow1/main.dart';
+import 'package:devflow1/screens/home_screen.dart';
+import 'package:devflow1/screens/splash_screen.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
-  testWidgets('DevFlow app smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const DevFlowApp());
+  testWidgets('shows the splash screen, then the built-in cards', (
+    tester,
+  ) async {
+    SharedPreferences.setMockInitialValues({});
 
-    // Verify that the app loads
-    expect(find.byType(DevFlowApp), findsOneWidget);
+    await tester.pumpWidget(const DevFlowApp());
+    expect(find.byType(SplashScreen), findsOneWidget);
+
+    // The splash screen stays for two seconds before opening the home screen.
+    await tester.pump(const Duration(seconds: 2));
+    await tester.pumpAndSettle();
+
+    expect(find.byType(HomeScreen), findsOneWidget);
+    // HTTP requests fail in widget tests, so the 16 built-in cards are used.
+    expect(find.text('1 / 16 cartes'), findsOneWidget);
   });
 }

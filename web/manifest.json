@@ -1,6 +1,6 @@
 {
-    "name": "devflow1",
-    "short_name": "devflow1",
+    "name": "DevFlow",
+    "short_name": "DevFlow",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

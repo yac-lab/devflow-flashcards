@@ -30,8 +30,8 @@ DevFlow aide les étudiants et les développeurs débutants à préparer un exam
 Il faut un SDK Flutter qui inclut Dart 3.11 ou une version plus récente.
 
 ```bash
-git clone https://github.com/yac-lab/DevFlow.git
-cd DevFlow
+git clone https://github.com/yac-lab/devflow-flashcards.git
+cd devflow-flashcards
 flutter pub get
 flutter run
 ```
@@ -40,17 +40,13 @@ flutter run
 
 ```text
 lib/
-├── main.dart    Application, état et écrans
+├── main.dart    Point d'entrée et thème
 ├── models/      Modèle Flashcard
-└── services/    Chargement des cartes, cache et favoris
+├── screens/     Lancement, accueil, réponse, favoris, à propos
+├── services/    Chargement des cartes, cache et favoris
+├── state/       État de l'application (Provider)
+└── widgets/     Carte, logo et message d'erreur
 ```
-
-Les dossiers `screens/`, `state/` et `widgets/` contiennent une version découpée de `main.dart`, qui n'est pas encore utilisée par l'application.
-
-### Limites connues
-
-- La version Android de production ne déclare pas encore la permission Internet. Elle utilise donc les cartes intégrées.
-- Le test de démarrage échoue, car il n'attend pas la fin de l'écran de lancement.
 
 ### Équipe
 
@@ -61,6 +57,10 @@ Les dossiers `screens/`, `state/` et `widgets/` contiennent une version découp�
 | Scarline Joseph | Écrans des favoris, de réponse et « À propos », logo, gestion des erreurs |
 
 L'utilisation de l'IA est documentée par chaque membre : [Yves Angello](Apependix-Ai_Cesar_Yves_Angello.md), [Wanguy](AI-UsageWanguyC.md), [Scarline](AI-UsageScarlineJ.md).
+
+### Licence
+
+Le code est publié sous [licence MIT](LICENSE).
 
 ## English
 
@@ -73,6 +73,6 @@ DevFlow is a Flutter flashcard app that helps students and junior developers rev
 
 To run it, install a Flutter SDK that includes Dart 3.11 or later, then run `flutter pub get` and `flutter run`.
 
-**Known limitations:** the Android release build does not declare the Internet permission yet, so it uses the built-in cards. The startup test currently fails because it does not wait for the splash screen to finish.
-
 **Team:** Yves Angello Cesar (data, API, local storage, state), Wanguy Calvert (splash and home screens, navigation, progress), Scarline Joseph (favorites, answer and about screens, logo, error handling). The app interface is in French.
+
+**License:** [MIT](LICENSE).
