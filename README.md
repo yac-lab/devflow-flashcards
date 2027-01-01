@@ -1,82 +1,78 @@
-ABSTRACT-DEVFLOW 
+# DevFlow
 
-Non aplikasyon an: DevFlow 
+**Application Flutter de flashcards pour réviser Flutter, Dart et Android.**
 
-Kategori: Education / Programming / Flashcards 
+[Français](#français) · [English](#english) · [Kreyòl](docs/abstract-ht.md)
 
-Objektif aplikasyon an 
+## Français
 
-DevFlow se yon aplikasyon mobil ki fèt pou ede etidyan ak devlopè debitan 
-revize konsèp enpòtan nan Flutter, Dart ak devlopman Android atravè sistèm 
-flashcards entèaktif. Objektif prensipal la se rann aprantisaj la pi rapid, pi senp, 
-epi pi amizan gras ak kestyon teknik, repons klè, ak eksplikasyon detaye ansanm 
-ak lyen ki mennen sou dokimantasyon ofisyèl yo. 
+DevFlow aide les étudiants et les développeurs débutants à préparer un examen, une soutenance ou un entretien technique. Chaque carte pose une question, puis donne une réponse courte, une explication et un lien vers la documentation officielle.
 
-Ki pwoblèm li rezoud 
+### Fonctionnalités
 
-Aplikasyon an ede etidyan ki gen difikilte pou metrize ak sonje konsèp teknik nan 
-Android, Dart ak Flutter, espesyalman timoun L4 yo ki ap prepare pou egzamen, 
-soutenans, pwojè final oswa menm entèvyou teknik. Li pèmèt yo revize kestyon 
-teknik yo yon fason rapid, estriktire ak entèaktif, atravè kestyon o aza ki ranfòse 
-memorizasyon ak konpreyansyon. 
-Chak kestyon vini ak repons klè ak eksplikasyon detaye pou ede itilizatè yo 
-konprann pi byen chak nosyon. Aplikasyon an pèmèt tou make kestyon enpòtan 
-kòm favori pou yon revizyon plis pèsonalize. Anplis, menm si pa gen entènèt, li 
-ka itilize done ki te deja sove lokalman gras ak sistèm estokaj entegre a. 
+- Cartes présentées dans un ordre aléatoire, avec une barre de progression
+- Écran de réponse avec explication et lien vers la documentation
+- Favoris enregistrés sur l'appareil
+- Utilisation hors ligne : les cartes téléchargées sont gardées en cache, et 16 cartes sont intégrées à l'application
 
-Fonksyonalite prensipal yo 
-- Chaje flashcards depi yon API ekstèn - Melanje kestyon yo otomatikman (random shuffle) 
-- Afichaj kestyon ak repons sou ekran diferan 
-- Montre eksplikasyon detaye pou chak kestyon 
-- Lyen dirèk pou wè dokimantasyon ofisyèl
-- Sistèm favori ak estokaj lokal (SharedPreferences) 
-- Pwogrè vizyèl (progress bar) 
-- Jesyon erè ak bouton pou reeseye 
-- Splash screen ak entèfas modèn (Google Fonts, Material Design) 
+### Technologies
 
-Moun, Wòl ak Responsablite 
+| Besoin | Outil |
+| --- | --- |
+| Interface | Flutter, Material Design, `google_fonts` |
+| Gestion d'état | `provider` |
+| Chargement des cartes | `http`, depuis un fichier JSON en ligne |
+| Favoris et cache | `shared_preferences` |
+| Liens et images | `url_launcher`, `cached_network_image` |
 
-CESAR Yves Angello 
-Wòl: Backend 
-Responsablite: Modèl Flashcard, API, estokaj lokal (favori/cache), jesyon eta 
-aplikasyon an 
+### Lancer le projet
 
-CALVERT Wanguy 
-Wòl: Frontend A 
-Responsablite: SplashScreen, HomeScreen, navigasyon, ba pwogrè, bouton yo 
+Il faut un SDK Flutter qui inclut Dart 3.11 ou une version plus récente.
 
-JOSEPH Scarline 
-Wòl: Frontend B 
-Responsablite: LibraryScreen (favori), DetailScreen (repons), AboutScreen, 
-Logo DevFlow, jesyon erè 
+```bash
+git clone https://github.com/yac-lab/DevFlow.git
+cd DevFlow
+flutter pub get
+flutter run
+```
 
-Rezime teknik 
-Aplikasyon an devlope ak Flutter epi li itilize achitekti ki baze sou Provider pou 
-jesyon eta (state management). 
-Li gen plizyè ekran prensipal: 
-- SplashScreen (ekran lansman) 
-- HomeScreen (afichaj kestyon ak pwogrè) 
-- DetailScreen (repons ak eksplikasyon) 
-- LibraryScreen (lis kestyon favori yo) 
-- AboutScreen (enfòmasyon sou pwojè a ak ekip la) 
+### Organisation du code
 
-Teknoloji ak pakè yo itilize: 
-- http pou rekipere done depi API 
-- provider pou jesyon eta 
-- shared_preferences pou estokaj lokal 
-- url_launcher pou ouvri lyen ekstèn 
-- google_fonts pou amelyore aparans tipografi
+```text
+lib/
+├── main.dart    Application, état et écrans
+├── models/      Modèle Flashcard
+└── services/    Chargement des cartes, cache et favoris
+```
 
-Nan README a, Mesye a ap jwenn referans sou tout dokiman enpòtan ki gen rapò ak pwojè a.
-Tout dokiman ofisyèl yo (abstract, APK, videyo demonstrasyon, lyen Google Drive, dokiman itilizasyon AI, elatriye) rasanble nan yon fichye .md espesyal ki nan repozitwa a:
+Les dossiers `screens/`, `state/` et `widgets/` contiennent une version découpée de `main.dart`, qui n'est pas encore utilisée par l'application.
 
--abstract,apk,video,linkdrive.md
+### Limites connues
 
--AI-UsageScarlineJ.md
+- La version Android de production ne déclare pas encore la permission Internet. Elle utilise donc les cartes intégrées.
+- Le test de démarrage échoue, car il n'attend pas la fin de l'écran de lancement.
 
--AI-UsageWanguyC.md
+### Équipe
 
-Sa pèmèt tout enfòmasyon enpòtan yo aksesib fasilman nan menm espas la, dirèkteman nan repozitwa GitHub la.
+| Membre | Rôle |
+| --- | --- |
+| Yves Angello Cesar | Modèle de données, API, stockage local, gestion d'état |
+| Wanguy Calvert | Écrans de lancement et d'accueil, navigation, progression |
+| Scarline Joseph | Écrans des favoris, de réponse et « À propos », logo, gestion des erreurs |
 
-Aplikasyon an entegre yon sistèm cache lokal pou pèmèt itilizasyon menm si 
-koneksyon entènèt la pa disponib. 
+L'utilisation de l'IA est documentée par chaque membre : [Yves Angello](Apependix-Ai_Cesar_Yves_Angello.md), [Wanguy](AI-UsageWanguyC.md), [Scarline](AI-UsageScarlineJ.md).
+
+## English
+
+DevFlow is a Flutter flashcard app that helps students and junior developers review Flutter, Dart and Android before an exam, a project defense or a technical interview. Each card asks a question, then gives a short answer, an explanation and a link to the official documentation.
+
+- Cards in random order, with a progress bar
+- Favorites saved on the device
+- Offline use, with cached cards and 16 built-in cards
+- Built with Flutter, `provider`, `http` and `shared_preferences`
+
+To run it, install a Flutter SDK that includes Dart 3.11 or later, then run `flutter pub get` and `flutter run`.
+
+**Known limitations:** the Android release build does not declare the Internet permission yet, so it uses the built-in cards. The startup test currently fails because it does not wait for the splash screen to finish.
+
+**Team:** Yves Angello Cesar (data, API, local storage, state), Wanguy Calvert (splash and home screens, navigation, progress), Scarline Joseph (favorites, answer and about screens, logo, error handling). The app interface is in French.
